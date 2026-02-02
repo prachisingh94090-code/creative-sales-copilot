@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stranger Things AI Chat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    background: radial-gradient(circle at top, #1a0000, #000000 70%);
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chat-container {
+    width: 380px;
+    height: 600px;
+    background: rgba(10, 10, 10, 0.9);
+    border-radius: 18px;
+    box-shadow:
+        0 0 15px #ff0033,
+        0 0 40px #ff0033;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 2px solid #ff0033;
+}
+
+.chat-header {
+    padding: 15px;
+    text-align: center;
+    background: linear-gradient(90deg, #400000, #ff0033, #400000);
+    font-size: 20px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #ff0033;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.message {
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    max-width: 75%;
+    border-radius: 14px;
+}
+
+.bot {
+    background: rgba(255, 0, 51, 0.15);
+    border: 1px solid #ff0033;
+    box-shadow: 0 0 8px #ff0033;
+}
+
+.user {
+    background: rgba(0, 100, 255, 0.15);
+    border: 1px solid #0080ff;
+    margin-left: auto;
+    box-shadow: 0 0 8px #0080ff;
+}
+
+.chat-input {
+    display: flex;
+    border-top: 1px solid #ff0033;
+}
+
+.chat-input input {
+    flex: 1;
+    background: black;
+    border: none;
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+    outline: none;
+}
+
+.chat-input button {
+    background: #ff0033;
+    border: none;
+    color: white;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.chat-input button:hover {
+    box-shadow: 0 0 15px #ff0033;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-thumb {
+    background: #ff0033;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">STRANGER AI</div>
+
+    <div class="chat-body">
+<iframe
+src="https://app.relevanceai.com/agents/f1db6c/633f294e-a4ba-42f9-80e9-d68b60f45729/a415f6de-4a11-4af4-b8ee-fc6951a1e1b7/embed-chat?hide_tool_steps=false&hide_file_uploads=false&hide_conversation_list=false&bubble_style=agent&primary_color=%236190ff&bubble_icon=pd%2Fchat&input_placeholder_text=Type+your+message...&hide_logo=false&hide_description=false"
+style="width:100%; height:100%; border:none;">
+</iframe>
+</div>
+        <div class="message bot">Welcome to the Upside Down 🩸</div>
+        <div class="message user">Hello</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Type your message...">
+        <button>Send</button>
+    </div>
+</div>
+
+</body>
+</html>
